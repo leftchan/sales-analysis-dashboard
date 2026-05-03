@@ -1,0 +1,421 @@
+{
+  "store_performance": {
+    "avg_sales": 4853498.6,
+    "high_performers": [
+      "大阪店"
+    ],
+    "low_performers": [
+      "札幌店"
+    ],
+    "store_details": [
+      {
+        "store": "仙台店",
+        "total_sales": 5057320,
+        "transactions": 130,
+        "avg_unit_price": 12611.8,
+        "avg_per_transaction": 38902.5,
+        "gap_pct": 4.2,
+        "performance": "中",
+        "strong_categories": [],
+        "weak_categories": []
+      },
+      {
+        "store": "名古屋店",
+        "total_sales": 4888781,
+        "transactions": 133,
+        "avg_unit_price": 11894.8,
+        "avg_per_transaction": 36757.8,
+        "gap_pct": 0.73,
+        "performance": "中",
+        "strong_categories": [],
+        "weak_categories": []
+      },
+      {
+        "store": "大阪店",
+        "total_sales": 5494399,
+        "transactions": 147,
+        "avg_unit_price": 11867.0,
+        "avg_per_transaction": 37376.9,
+        "gap_pct": 13.2,
+        "performance": "高",
+        "strong_categories": [],
+        "weak_categories": []
+      },
+      {
+        "store": "広島店",
+        "total_sales": 4604827,
+        "transactions": 140,
+        "avg_unit_price": 11717.1,
+        "avg_per_transaction": 32891.6,
+        "gap_pct": -5.12,
+        "performance": "中",
+        "strong_categories": [],
+        "weak_categories": []
+      },
+      {
+        "store": "新宿店",
+        "total_sales": 4497128,
+        "transactions": 105,
+        "avg_unit_price": 14141.9,
+        "avg_per_transaction": 42829.8,
+        "gap_pct": -7.34,
+        "performance": "中",
+        "strong_categories": [
+          "アクセサリー(+7.3pt)"
+        ],
+        "weak_categories": []
+      },
+      {
+        "store": "札幌店",
+        "total_sales": 4128696,
+        "transactions": 104,
+        "avg_unit_price": 13233.0,
+        "avg_per_transaction": 39699.0,
+        "gap_pct": -14.93,
+        "performance": "低",
+        "strong_categories": [
+          "アクセサリー(+6.4pt)"
+        ],
+        "weak_categories": []
+      },
+      {
+        "store": "横浜店",
+        "total_sales": 5017092,
+        "transactions": 133,
+        "avg_unit_price": 12480.3,
+        "avg_per_transaction": 37722.5,
+        "gap_pct": 3.37,
+        "performance": "中",
+        "strong_categories": [],
+        "weak_categories": []
+      },
+      {
+        "store": "池袋店",
+        "total_sales": 4764866,
+        "transactions": 119,
+        "avg_unit_price": 12948.0,
+        "avg_per_transaction": 40040.9,
+        "gap_pct": -1.83,
+        "performance": "中",
+        "strong_categories": [],
+        "weak_categories": []
+      },
+      {
+        "store": "渋谷店",
+        "total_sales": 4823855,
+        "transactions": 140,
+        "avg_unit_price": 11910.8,
+        "avg_per_transaction": 34456.1,
+        "gap_pct": -0.61,
+        "performance": "中",
+        "strong_categories": [],
+        "weak_categories": [
+          "アクセサリー(-7.2pt)"
+        ]
+      },
+      {
+        "store": "福岡店",
+        "total_sales": 5258022,
+        "transactions": 128,
+        "avg_unit_price": 13345.2,
+        "avg_per_transaction": 41078.3,
+        "gap_pct": 8.33,
+        "performance": "中",
+        "strong_categories": [
+          "レディース(+6.3pt)"
+        ],
+        "weak_categories": []
+      }
+    ]
+  },
+  "portfolio": {
+    "avg_product_sales": 2110216.8,
+    "category_details": [
+      {
+        "category": "アクセサリー",
+        "total_sales": 13650699,
+        "share_pct": 28.13,
+        "transactions": 278,
+        "avg_unit_price": 17483.0,
+        "avg_quantity": 2.77
+      },
+      {
+        "category": "キッズ",
+        "total_sales": 3963576,
+        "share_pct": 8.17,
+        "transactions": 248,
+        "avg_unit_price": 5346.3,
+        "avg_quantity": 3.0
+      },
+      {
+        "category": "シューズ",
+        "total_sales": 13736655,
+        "share_pct": 28.3,
+        "transactions": 267,
+        "avg_unit_price": 16392.7,
+        "avg_quantity": 3.11
+      },
+      {
+        "category": "メンズ",
+        "total_sales": 7786287,
+        "share_pct": 16.04,
+        "transactions": 255,
+        "avg_unit_price": 9766.7,
+        "avg_quantity": 3.11
+      },
+      {
+        "category": "レディース",
+        "total_sales": 9397769,
+        "share_pct": 19.36,
+        "transactions": 231,
+        "avg_unit_price": 12645.6,
+        "avg_quantity": 3.17
+      }
+    ],
+    "expansion_candidates": [
+      {
+        "product": "シューズ_スニーカー",
+        "category": "シューズ",
+        "product_name": "スニーカー",
+        "total_sales": 2030017,
+        "penetration": 0.8,
+        "handling_stores": 8,
+        "opportunity_sales": 507504
+      },
+      {
+        "product": "キッズ_Tシャツ",
+        "category": "キッズ",
+        "product_name": "Tシャツ",
+        "total_sales": 711247,
+        "penetration": 0.9,
+        "handling_stores": 9,
+        "opportunity_sales": 79027
+      }
+    ],
+    "review_candidates": [
+      {
+        "product": "アクセサリー_時計",
+        "category": "アクセサリー",
+        "product_name": "時計",
+        "total_sales": 1826038,
+        "penetration": 1.0,
+        "handling_stores": 10
+      },
+      {
+        "product": "キッズ_Tシャツ",
+        "category": "キッズ",
+        "product_name": "Tシャツ",
+        "total_sales": 711247,
+        "penetration": 0.9,
+        "handling_stores": 9
+      },
+      {
+        "product": "キッズ_スニーカー",
+        "category": "キッズ",
+        "product_name": "スニーカー",
+        "total_sales": 626866,
+        "penetration": 1.0,
+        "handling_stores": 10
+      },
+      {
+        "product": "キッズ_パンツ",
+        "category": "キッズ",
+        "product_name": "パンツ",
+        "total_sales": 739517,
+        "penetration": 1.0,
+        "handling_stores": 10
+      },
+      {
+        "product": "キッズ_パーカー",
+        "category": "キッズ",
+        "product_name": "パーカー",
+        "total_sales": 1008156,
+        "penetration": 1.0,
+        "handling_stores": 10
+      },
+      {
+        "product": "キッズ_リュック",
+        "category": "キッズ",
+        "product_name": "リュック",
+        "total_sales": 877790,
+        "penetration": 1.0,
+        "handling_stores": 10
+      },
+      {
+        "product": "シューズ_スニーカー",
+        "category": "シューズ",
+        "product_name": "スニーカー",
+        "total_sales": 2030017,
+        "penetration": 0.8,
+        "handling_stores": 8
+      },
+      {
+        "product": "メンズ_Tシャツ",
+        "category": "メンズ",
+        "product_name": "Tシャツ",
+        "total_sales": 1160572,
+        "penetration": 1.0,
+        "handling_stores": 10
+      },
+      {
+        "product": "メンズ_シャツ",
+        "category": "メンズ",
+        "product_name": "シャツ",
+        "total_sales": 1742711,
+        "penetration": 1.0,
+        "handling_stores": 10
+      }
+    ]
+  },
+  "weekday_pattern": {
+    "best_day": "水曜日",
+    "worst_day": "金曜日",
+    "details": [
+      {
+        "weekday": "月曜日",
+        "total_sales": 8712658,
+        "avg_sales": 1742531.6,
+        "transactions": 208,
+        "avg_unit_price": 13656.2
+      },
+      {
+        "weekday": "火曜日",
+        "total_sales": 7959834,
+        "avg_sales": 1591966.8,
+        "transactions": 210,
+        "avg_unit_price": 12942.8
+      },
+      {
+        "weekday": "水曜日",
+        "total_sales": 10119242,
+        "avg_sales": 2023848.4,
+        "transactions": 251,
+        "avg_unit_price": 12601.8
+      },
+      {
+        "weekday": "木曜日",
+        "total_sales": 7415559,
+        "avg_sales": 1853889.8,
+        "transactions": 180,
+        "avg_unit_price": 13361.4
+      },
+      {
+        "weekday": "金曜日",
+        "total_sales": 4552294,
+        "avg_sales": 1138073.5,
+        "transactions": 133,
+        "avg_unit_price": 11495.7
+      },
+      {
+        "weekday": "土曜日",
+        "total_sales": 5030503,
+        "avg_sales": 1257625.8,
+        "transactions": 157,
+        "avg_unit_price": 11129.4
+      },
+      {
+        "weekday": "日曜日",
+        "total_sales": 4744896,
+        "avg_sales": 1186224.0,
+        "transactions": 140,
+        "avg_unit_price": 11629.6
+      }
+    ],
+    "store_volatility": [
+      {
+        "store": "横浜店",
+        "daily_sales_std": 133207.5
+      },
+      {
+        "store": "新宿店",
+        "daily_sales_std": 129262.6
+      },
+      {
+        "store": "仙台店",
+        "daily_sales_std": 112694.7
+      },
+      {
+        "store": "池袋店",
+        "daily_sales_std": 111230.5
+      },
+      {
+        "store": "福岡店",
+        "daily_sales_std": 103656.3
+      },
+      {
+        "store": "札幌店",
+        "daily_sales_std": 100494.4
+      },
+      {
+        "store": "渋谷店",
+        "daily_sales_std": 95089.9
+      },
+      {
+        "store": "大阪店",
+        "daily_sales_std": 85759.6
+      },
+      {
+        "store": "名古屋店",
+        "daily_sales_std": 77589.4
+      },
+      {
+        "store": "広島店",
+        "daily_sales_std": 75298.4
+      }
+    ]
+  },
+  "opportunity_quantification": {
+    "A_store_gap": {
+      "description": "低パフォーマンス店舗が全体平均並みになった場合の売上増加額",
+      "max_store": "大阪店",
+      "max_store_sales": 5494399,
+      "min_store": "札幌店",
+      "min_store_sales": 4128696,
+      "current_gap_yen": 1365703,
+      "potential_upside_yen": 724802
+    },
+    "B_category_concentration": {
+      "top2_categories": [
+        "シューズ",
+        "アクセサリー"
+      ],
+      "top2_share_pct": 56.43,
+      "bottom2_categories": [
+        "メンズ",
+        "キッズ"
+      ],
+      "bottom2_share_pct": 24.21,
+      "potential_upside_yen": 7664131
+    },
+    "C_unit_price_gap": {
+      "max_store": "新宿店",
+      "max_unit_price": 14141.9,
+      "min_store": "広島店",
+      "min_unit_price": 11717.1,
+      "gap_yen": 2424.8,
+      "potential_upside_yen": 6151787
+    },
+    "D_product_expansion": {
+      "description": "横展開候補商品が全店舗で販売された場合の理論的売上増加額",
+      "candidates": [
+        {
+          "product": "シューズ_スニーカー",
+          "category": "シューズ",
+          "product_name": "スニーカー",
+          "current_stores": 8,
+          "untapped_stores": 2,
+          "opportunity_yen": 507504
+        },
+        {
+          "product": "キッズ_Tシャツ",
+          "category": "キッズ",
+          "product_name": "Tシャツ",
+          "current_stores": 9,
+          "untapped_stores": 1,
+          "opportunity_yen": 79027
+        }
+      ],
+      "total_opportunity_yen": 586531
+    }
+  }
+}
