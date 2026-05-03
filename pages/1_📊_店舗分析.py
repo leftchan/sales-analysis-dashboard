@@ -125,7 +125,7 @@ with tab_all:
         fig.update_layout(
             showlegend=False, coloraxis_showscale=False,
             xaxis_title="売上金額（円）", yaxis_title="",
-            font_family="Hiragino Sans, Meiryo, sans-serif",
+            font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
             margin=dict(l=0, r=16, t=20, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff"
         )
         st.plotly_chart(fig, use_container_width=True)
@@ -147,7 +147,7 @@ with tab_all:
         fig2.update_layout(
             showlegend=False, coloraxis_showscale=False,
             xaxis_title="客単価（円）", yaxis_title="",
-            font_family="Hiragino Sans, Meiryo, sans-serif",
+            font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
             margin=dict(l=0, r=16, t=20, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff"
         )
         st.plotly_chart(fig2, use_container_width=True)
@@ -213,7 +213,7 @@ with tab_single:
         fig3.update_layout(
             barmode="group",
             xaxis_title="カテゴリ", yaxis_title="売上金額（円）",
-            font_family="Hiragino Sans, Meiryo, sans-serif",
+            font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
             margin=dict(l=0, r=16, t=20, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff",
             height=380, legend=dict(orientation="h", yanchor="bottom", y=-0.2)
         )
@@ -230,7 +230,7 @@ with tab_single:
         )
         fig4.update_layout(
             xaxis_title="日付", yaxis_title="売上金額（円）",
-            font_family="Hiragino Sans, Meiryo, sans-serif",
+            font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
             margin=dict(l=0, r=16, t=40, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff",
             title_font_size=14
         )

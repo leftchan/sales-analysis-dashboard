@@ -68,7 +68,7 @@ fig_daily = px.line(
 )
 fig_daily.update_layout(
     xaxis_title="日付", yaxis_title="売上金額（円）",
-    font_family="Hiragino Sans, Meiryo, sans-serif",
+    font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
     margin=dict(l=0, r=16, t=20, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff",
     legend=dict(orientation="h", yanchor="bottom", y=-0.25, title_text="店舗")
 )
@@ -112,7 +112,7 @@ with col_wd:
     ))
     fig_wd.update_layout(
         xaxis_title="曜日", yaxis_title="平均売上金額（円）",
-        font_family="Hiragino Sans, Meiryo, sans-serif",
+        font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
         margin=dict(l=0, r=16, t=20, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff",
         height=380
     )
@@ -176,7 +176,7 @@ fig_cum.add_trace(go.Scatter(
 ))
 fig_cum.update_layout(
     xaxis_title="日付", yaxis_title="累積売上金額（円）",
-    font_family="Hiragino Sans, Meiryo, sans-serif",
+    font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
     margin=dict(l=0, r=16, t=20, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff",
     height=360
 )

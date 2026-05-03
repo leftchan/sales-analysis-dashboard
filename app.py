@@ -108,7 +108,7 @@ with col_left:
     fig.update_layout(
         showlegend=False, coloraxis_showscale=False,
         xaxis_title="売上金額（円）", yaxis_title="",
-        font_family="Hiragino Sans, Meiryo, sans-serif",
+        font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
         margin=dict(l=0, r=16, t=20, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff"
     )
     st.plotly_chart(fig, use_container_width=True)
@@ -126,7 +126,7 @@ with col_right:
         hovertemplate="<b>%{label}</b><br>売上: ¥%{value:,.0f}<br>構成比: %{percent}<extra></extra>"
     )
     fig2.update_layout(
-        font_family="Hiragino Sans, Meiryo, sans-serif",
+        font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
         margin=dict(l=0, r=0, t=20, b=0), paper_bgcolor="#fff",
         legend=dict(orientation="h", yanchor="bottom", y=-0.2)
     )

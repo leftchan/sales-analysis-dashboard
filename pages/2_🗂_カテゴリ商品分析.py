@@ -97,7 +97,7 @@ fig_heat = px.imshow(
     labels=dict(x="カテゴリ", y="店舗", color="売上金額")
 )
 fig_heat.update_layout(
-    font_family="Hiragino Sans, Meiryo, sans-serif",
+    font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
     margin=dict(l=0, r=0, t=20, b=0), paper_bgcolor="#fff"
 )
 st.plotly_chart(fig_heat, use_container_width=True)
@@ -123,7 +123,7 @@ with col_left:
     fig_top10.update_layout(
         showlegend=False, coloraxis_showscale=False,
         xaxis_title="売上金額（円）", yaxis_title="",
-        font_family="Hiragino Sans, Meiryo, sans-serif",
+        font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
         margin=dict(l=0, r=16, t=20, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff"
     )
     st.plotly_chart(fig_top10, use_container_width=True)

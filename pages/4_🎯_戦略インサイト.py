@@ -156,7 +156,7 @@ fig_opp.add_vline(
 fig_opp.update_layout(
     barmode="overlay",
     xaxis_title="改善余地（円）", yaxis_title="",
-    font_family="Hiragino Sans, Meiryo, sans-serif",
+    font_family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif",
     margin=dict(l=0, r=120, t=20, b=0), plot_bgcolor="#fff", paper_bgcolor="#fff",
     height=280, showlegend=False
 )
